@@ -6,7 +6,7 @@ Simple website that scans [Smart Health Cards](https://smarthealth.cards/) QR co
 
 ## Demo
 
-<a href="https://bramp.github.io/smart-health-card-scanner/">https://bramp.github.io/smart-health-card-scanner/</a>
+<a href="https://bramp.net/smart-health-card-scanner/">https://bramp.net/smart-health-card-scanner/</a>
 
 ## More information
 
